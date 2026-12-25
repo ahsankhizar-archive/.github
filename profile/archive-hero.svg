@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Ahsan Khizar Archive — Private Cold-Storage Vault">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#262626"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="260" rx="22"/>
+    </clipPath>
+    <style>
+      .mono-badge { font: 700 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #C9EF35; letter-spacing: 0.10em; }
+      .mono-meta  { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8E8E93; letter-spacing: 0.04em; }
+      .title      { font: 900 36px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #FFFFFF; letter-spacing: -0.03em; }
+      .subtitle   { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #B8B8BE; }
+      .routing    { font: 600 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #D4D4D8; }
+      .highlight  { font: 800 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #C9EF35; }
+      .vault-lbl  { font: 800 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #C9EF35; letter-spacing: 0.12em; }
+      .vault-sub  { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8E8E93; letter-spacing: 0.06em; }
+      .ak-mark    { font: 900 34px -apple-system, BlinkMacSystemFont, "Segoe UI", "Arial Black", sans-serif; fill: #111111; letter-spacing: -0.05em; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Matte Black Foundation + Subtle Dot Grid -->
+    <rect width="900" height="260" fill="#111111"/>
+    <rect width="900" height="260" fill="url(#dotGrid)"/>
+    <rect x="0.75" y="0.75" width="898.5" height="258.5" rx="21.25" fill="none" stroke="#262626" stroke-width="1.5"/>
+
+    <!-- Top Accent Bar -->
+    <rect x="34" y="30" width="212" height="28" rx="14" fill="#1A1A1A" stroke="#2E2E2E" stroke-width="1"/>
+    <circle cx="50" cy="44" r="4" fill="#FF2E93"/>
+    <text x="64" y="48" class="mono-badge">PRIVATE ARCHIVE VAULT</text>
+
+    <text x="866" y="48" text-anchor="end" class="mono-meta">ahsankhizar-archive // read-only storage</text>
+
+    <!-- Main Left Editorial Copy -->
+    <text x="34" y="114" class="title">Ahsan Khizar Archive</text>
+    <text x="34" y="146" class="subtitle">Historical coursework, retired prototypes, and early engineering snapshots.</text>
+
+    <!-- Subtle Divider -->
+    <line x1="34" y1="176" x2="624" y2="176" stroke="#242424" stroke-width="1"/>
+
+    <!-- Canonical Redirect Copy -->
+    <text x="34" y="206" class="routing">Active Applied AI, FastAPI, PyTorch &amp; MCP systems live on <tspan class="highlight">@ahsankhizar5</tspan></text>
+    <text x="34" y="229" class="mono-meta">VeriVox · DocuSync · Open Video Studio · Karobar Saathi · PIGEON</text>
+
+    <!-- Right Geometric Vault Monolith Card -->
+    <rect x="664" y="68" width="202" height="162" rx="16" fill="#171717" stroke="#2A2A2A" stroke-width="1.2"/>
+
+    <!-- Acid Lime Volt Folder Monolith Icon -->
+    <g transform="translate(717, 88)">
+      <path d="M 8,14 C 8,9.6 11.6,6 16,6 L 40,6 L 48,16 L 80,16 C 84.4,16 88,19.6 88,24 L 88,74 C 88,78.4 84.4,82 80,82 L 16,82 C 11.6,82 8,78.4 8,74 Z" fill="#C9EF35"/>
+      <text x="48" y="61" text-anchor="middle" class="ak-mark">AK</text>
+      <rect x="74" y="6" width="12" height="12" rx="3" fill="#FF2E93"/>
+    </g>
+
+    <text x="765" y="196" text-anchor="middle" class="vault-lbl">COLD STORAGE</text>
+    <text x="765" y="214" text-anchor="middle" class="vault-sub">18 PRIVATE REPOS</text>
+  </g>
+</svg>
